@@ -5,7 +5,7 @@ class SideMenu {
     this.openBtn = page.getByRole('button', { name: 'Open Menu' });
     this.closeBtn = page.getByRole('button', { name: 'Close Menu' });
     this.allItemsLink = page.getByRole('link', { name: 'All Items' });
-    this.logoutLink = page.getByRole('link', { name: 'Logout' });
+    this.logoutLink = page.getByRole('button', { name: 'Logout' });
     this.resetLink = page.getByRole('link', { name: 'Reset App State' });
   }
 

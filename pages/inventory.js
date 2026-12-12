@@ -17,8 +17,8 @@ class InventoryPage {
   }
 
   async openProduct(name) {
-    // the image and the title are both links with the product name, either one works
-    await this.page.getByRole('link', { name, exact: true }).first().click();
+    // the image and the title are both "View details for ..." buttons, either one works
+    await this.page.getByRole('button', { name: `View details for ${name}`, exact: true }).first().click();
   }
 
   async openCart() {

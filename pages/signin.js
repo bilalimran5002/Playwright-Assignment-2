@@ -8,7 +8,7 @@ class SignInPage {
     this.usernameInput = page.getByRole('textbox', { name: 'Username' });
     this.passwordInput = page.getByRole('textbox', { name: 'Password' });
     this.loginBtn = page.getByRole('button', { name: 'Login', exact: true });
-    this.errorMsg = page.getByRole('heading', { name: /Epic sadface/ });
+    this.errorMsg = page.getByRole('alert').filter({ hasText: /Epic sadface/ });
     // "Products" title is just a span, no role to grab
     this.productsTitle = page.locator('.title');
   }
